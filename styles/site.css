@@ -1,0 +1,11 @@
+
+body { font-family: Arial, sans-serif; margin:0; }
+.nav { background:#eee; padding:10px; display:flex; gap:10px; flex-wrap:wrap; }
+.content { padding: 20px; }
+label { display:block; margin-top:8px; }
+input[type=text], input[type=password], textarea, select { width: 300px; padding:6px; }
+button, input[type=submit] { padding:6px 12px; margin-top:10px; }
+table { border-collapse: collapse; margin-top:10px; }
+th, td { border:1px solid #ccc; padding:6px 10px; }
+.success { color: green; }
+.error { color: red; }
